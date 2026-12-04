@@ -1,0 +1,239 @@
+{
+  "level": 15,
+  "source": "第15关_顺序表并行交易评估.ipynb 中保存的华为平台运行输出",
+  "device": "Ascend910B4",
+  "trade_id": 265877384,
+  "prefix_count": 67077,
+  "cores": 32,
+  "avg_us": 71.848,
+  "check": "PASS",
+  "decision": "投资成功",
+  "volume_sum": 5678176,
+  "turnover_sum": "16450902280800",
+  "per_core": [
+    {
+      "core": 0,
+      "start": 0,
+      "end": 2097,
+      "volume": 169863,
+      "turnover": "490961793400"
+    },
+    {
+      "core": 1,
+      "start": 2097,
+      "end": 4194,
+      "volume": 210846,
+      "turnover": "607556289650"
+    },
+    {
+      "core": 2,
+      "start": 4194,
+      "end": 6291,
+      "volume": 173491,
+      "turnover": "498149815850"
+    },
+    {
+      "core": 3,
+      "start": 6291,
+      "end": 8388,
+      "volume": 159803,
+      "turnover": "458623418400"
+    },
+    {
+      "core": 4,
+      "start": 8388,
+      "end": 10485,
+      "volume": 163334,
+      "turnover": "468690598250"
+    },
+    {
+      "core": 5,
+      "start": 10485,
+      "end": 12581,
+      "volume": 158652,
+      "turnover": "454908421850"
+    },
+    {
+      "core": 6,
+      "start": 12581,
+      "end": 14677,
+      "volume": 157923,
+      "turnover": "452163033150"
+    },
+    {
+      "core": 7,
+      "start": 14677,
+      "end": 16773,
+      "volume": 169652,
+      "turnover": "484830138900"
+    },
+    {
+      "core": 8,
+      "start": 16773,
+      "end": 18869,
+      "volume": 156943,
+      "turnover": "448994287500"
+    },
+    {
+      "core": 9,
+      "start": 18869,
+      "end": 20965,
+      "volume": 218688,
+      "turnover": "626962170750"
+    },
+    {
+      "core": 10,
+      "start": 20965,
+      "end": 23061,
+      "volume": 186237,
+      "turnover": "535369045450"
+    },
+    {
+      "core": 11,
+      "start": 23061,
+      "end": 25157,
+      "volume": 179487,
+      "turnover": "516545043050"
+    },
+    {
+      "core": 12,
+      "start": 25157,
+      "end": 27253,
+      "volume": 181247,
+      "turnover": "523555572300"
+    },
+    {
+      "core": 13,
+      "start": 27253,
+      "end": 29349,
+      "volume": 192446,
+      "turnover": "557121073450"
+    },
+    {
+      "core": 14,
+      "start": 29349,
+      "end": 31445,
+      "volume": 218182,
+      "turnover": "632208166500"
+    },
+    {
+      "core": 15,
+      "start": 31445,
+      "end": 33541,
+      "volume": 220295,
+      "turnover": "639860453050"
+    },
+    {
+      "core": 16,
+      "start": 33541,
+      "end": 35637,
+      "volume": 193119,
+      "turnover": "562502604200"
+    },
+    {
+      "core": 17,
+      "start": 35637,
+      "end": 37733,
+      "volume": 179064,
+      "turnover": "521696754950"
+    },
+    {
+      "core": 18,
+      "start": 37733,
+      "end": 39829,
+      "volume": 162878,
+      "turnover": "474667368050"
+    },
+    {
+      "core": 19,
+      "start": 39829,
+      "end": 41925,
+      "volume": 157992,
+      "turnover": "460746433700"
+    },
+    {
+      "core": 20,
+      "start": 41925,
+      "end": 44021,
+      "volume": 149512,
+      "turnover": "435641640600"
+    },
+    {
+      "core": 21,
+      "start": 44021,
+      "end": 46117,
+      "volume": 179797,
+      "turnover": "524559127900"
+    },
+    {
+      "core": 22,
+      "start": 46117,
+      "end": 48213,
+      "volume": 188825,
+      "turnover": "551895034150"
+    },
+    {
+      "core": 23,
+      "start": 48213,
+      "end": 50309,
+      "volume": 163282,
+      "turnover": "477268019350"
+    },
+    {
+      "core": 24,
+      "start": 50309,
+      "end": 52405,
+      "volume": 200864,
+      "turnover": "586510991650"
+    },
+    {
+      "core": 25,
+      "start": 52405,
+      "end": 54501,
+      "volume": 147735,
+      "turnover": "430578907700"
+    },
+    {
+      "core": 26,
+      "start": 54501,
+      "end": 56597,
+      "volume": 147105,
+      "turnover": "428724730650"
+    },
+    {
+      "core": 27,
+      "start": 56597,
+      "end": 58693,
+      "volume": 160111,
+      "turnover": "466897958000"
+    },
+    {
+      "core": 28,
+      "start": 58693,
+      "end": 60789,
+      "volume": 184696,
+      "turnover": "539825222600"
+    },
+    {
+      "core": 29,
+      "start": 60789,
+      "end": 62885,
+      "volume": 166331,
+      "turnover": "485704034750"
+    },
+    {
+      "core": 30,
+      "start": 62885,
+      "end": 64981,
+      "volume": 167674,
+      "turnover": "488949601400"
+    },
+    {
+      "core": 31,
+      "start": 64981,
+      "end": 67077,
+      "volume": 212102,
+      "turnover": "618234529650"
+    }
+  ]
+}

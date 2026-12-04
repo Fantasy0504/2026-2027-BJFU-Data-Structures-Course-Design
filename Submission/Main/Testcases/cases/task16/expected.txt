@@ -1,0 +1,57 @@
+交易文件记录数: 2379074
+交易编号: 265877384
+股票代码: AAPL
+交易日期: 20191230
+当日记录数: 67077
+目标位置: 67077
+补齐叶子数: 131072
+补零叶子数: 63995
+树高: 17
+结点数: 262143
+计算核数: 32
+FORWARD h=1 count=65536 cores=32 block=2048
+FORWARD h=2 count=32768 cores=32 block=1024
+FORWARD h=3 count=16384 cores=32 block=512
+FORWARD h=4 count=8192 cores=32 block=256
+FORWARD h=5 count=4096 cores=32 block=128
+FORWARD h=6 count=2048 cores=32 block=64
+FORWARD h=7 count=1024 cores=32 block=32
+FORWARD h=8 count=512 cores=32 block=16
+FORWARD h=9 count=256 cores=32 block=8
+FORWARD h=10 count=128 cores=32 block=4
+FORWARD h=11 count=64 cores=32 block=2
+FORWARD h=12 count=32 cores=32 block=1
+FORWARD h=13 count=16 cores=16 block=1
+FORWARD h=14 count=8 cores=8 block=1
+FORWARD h=15 count=4 cores=4 block=1
+FORWARD h=16 count=2 cores=2 block=1
+FORWARD h=17 count=1 cores=1 block=1
+BACKWARD h=17 count=1 cores=1 block=1
+BACKWARD h=16 count=2 cores=2 block=1
+BACKWARD h=15 count=4 cores=4 block=1
+BACKWARD h=14 count=8 cores=8 block=1
+BACKWARD h=13 count=16 cores=16 block=1
+BACKWARD h=12 count=32 cores=32 block=1
+BACKWARD h=11 count=64 cores=32 block=2
+BACKWARD h=10 count=128 cores=32 block=4
+BACKWARD h=9 count=256 cores=32 block=8
+BACKWARD h=8 count=512 cores=32 block=16
+BACKWARD h=7 count=1024 cores=32 block=32
+BACKWARD h=6 count=2048 cores=32 block=64
+BACKWARD h=5 count=4096 cores=32 block=128
+BACKWARD h=4 count=8192 cores=32 block=256
+BACKWARD h=3 count=16384 cores=32 block=512
+BACKWARD h=2 count=32768 cores=32 block=1024
+BACKWARD h=1 count=65536 cores=32 block=2048
+BACKWARD h=0 count=131072 cores=32 block=4096
+根结点 B 成交量: 5678176
+根结点 B 成交额: 16450902280800
+前 8 笔成交量: 600 54 25 7 4 1 13 50
+前 8 笔累计成交量: 600 654 679 686 690 691 704 754
+累计成交量: 5678176
+累计成交额: 16450902280800
+校验: B、C 全部与线性累加一致
+成交价: 291.68
+VWAP: 289.72159864
+CPU 树计算平均耗时(us): 3209.06
+评价: 投资成功
