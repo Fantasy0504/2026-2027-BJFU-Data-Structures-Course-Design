@@ -1,0 +1,24 @@
+{
+  "tasks_dir": "../demo-data",
+  "compiler": [],
+  "course_sources": {
+    "task01_股票基本信息的存储.cpp": "../stages/01_storage/股票基本信息的存储.cpp",
+    "task02_股票基本信息的删除.cpp": "../stages/02_delete/股票基本信息的删除.cpp",
+    "task03_股票基本信息的修改.cpp": "../stages/03_modify/股票基本信息的修改.cpp",
+    "task04_基于顺序查找的股票信息查找.cpp": "../stages/04_sequential_search/基于顺序查找的股票信息查找.cpp",
+    "task05_基于折半查找的股票信息查找.cpp": "../stages/05_binary_search/基于折半查找的股票信息查找.cpp",
+    "task06_基于二叉排序树的股票信息查找.cpp": "../stages/06_bst_search/基于二叉排序树的股票信息查找.cpp",
+    "task07_基于B树的股票信息查找.cpp": "../stages/07_btree_search/基于B树的股票信息查找.cpp",
+    "task08_基于字典树的股票信息查找.cpp": "../stages/08_trie_search/基于字典树的股票信息查找.cpp",
+    "task09_基于开放地址法的股票信息散列查找.cpp": "../stages/09_open_addressing/基于开放地址法的股票信息散列查找.cpp",
+    "task10_基于链地址法的股票信息散列查找.cpp": "../stages/10_chaining/基于链地址法的股票信息散列查找.cpp",
+    "task11_基于直接插入排序的股票成交量统计.cpp": "../stages/11_insertion_sort/基于直接插入排序的股票成交量统计.cpp",
+    "task12_基于快速排序的股票交易量统计.cpp": "../stages/12_quick_sort/基于快速排序的股票交易量统计.cpp",
+    "task13_基于堆排序的股票成交量统计.cpp": "../stages/13_heap_sort/基于堆排序的股票成交量统计.cpp",
+    "task14_基于归并排序的股票成交量统计.cpp": "../stages/14_merge_sort/基于归并排序的股票成交量统计.cpp",
+    "task17_基于规则的股票信息实体识别.cpp": "../stages/15_entity_recognition/基于规则的股票信息实体识别.cpp",
+    "task18_基于规则的股票信息关系抽取.cpp": "../stages/16_relation_extraction/基于规则的股票信息关系抽取.cpp",
+    "task19_基于邻接表的股票知识图谱构建.cpp": "../stages/17_knowledge_graph/基于邻接表的股票知识图谱构建.cpp",
+    "task20_基于知识图谱的股票推荐.cpp": "../stages/18_stock_recommendation/基于知识图谱的股票推荐.cpp"
+  }
+}
