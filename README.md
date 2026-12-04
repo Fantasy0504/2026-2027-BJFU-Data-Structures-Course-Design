@@ -97,6 +97,4 @@ git lfs pull
 - 不要提交 API key、密码和任何个人信息
 - 超过 100 MB 的文件需要用 Git LFS 存放
 
-## 协作说明
 
-本项目的网页与文档在 Claude 协助下完成
