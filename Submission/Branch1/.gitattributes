@@ -1,0 +1,23 @@
+# Default line endings
+* text=auto eol=lf
+
+# Preserve accepted stages 01-06 byte-for-byte
+stages/0[1-6]_*/** -text !eol
+
+# Preserve the course submission fragments, benchmark, and upstream license verbatim
+stages/*/submission/accepted_fragment.cpp -text !eol whitespace=-trailing-space
+huawei-ascend/results/benchmark.csv -text !eol whitespace=cr-at-eol
+huawei-ascend/LICENSE -text !eol whitespace=cr-at-eol,-trailing-space
+
+# Preserve whitespace in the vendored sources and license text
+gui/backend/third_party/mongoose/mongoose.c -text !eol whitespace=-trailing-space
+gui/backend/third_party/mongoose/mongoose.h -text !eol whitespace=-trailing-space
+gui/backend/third_party/nlohmann/LICENSE.MIT -text !eol whitespace=-trailing-space
+
+# Binary files
+*.png -text !eol
+*.jpg -text !eol
+*.jpeg -text !eol
+*.gif -text !eol
+*.pdf -text !eol
+*.zip -text !eol

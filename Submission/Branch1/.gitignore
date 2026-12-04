@@ -1,0 +1,113 @@
+# Operating system
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# C/C++ build artifacts
+build/
+build_asc/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+bin/
+dist/
+*.exe
+*.o
+*.obj
+*.a
+*.out
+*.pdb
+*.ilk
+*.dSYM/
+*.dylib
+*.so
+*.dll
+
+# Python
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# Node.js and browser test output
+node_modules/
+.npm/
+.vite/
+playwright-report/
+test-results/
+coverage/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Course datasets, teacher templates, and tool output
+/data/
+/materials/
+/output/
+detail/
+stocks.txt
+new_stocks.txt
+trades.txt
+entity.txt
+relation.txt
+input.txt
+result.txt
+*.zip
+
+# Generated synthetic examples included with this branch
+!/demo-data/stocks.txt
+!/demo-data/trades.txt
+!/demo-data/entity.txt
+!/demo-data/relation.txt
+!/demo-data/detail/
+!/demo-data/detail/demo_[0-9][0-9][0-9].txt
+
+# Local Ascend originals and profiling output
+/huawei-ascend/level[0-9]*/02.*.ipynb
+/huawei-ascend/level[0-9]*/source/results/
+profile/
+PROF_*/
+*.profraw
+*.profdata
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.jks
+*.keystore
+.netrc
+.git-credentials
+.aws/
+.azure/
+gcloud/
+.secret/
+secrets/
+credentials.json
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Local Stock Analytics workspace
+/gui/runtime/
