@@ -4,9 +4,50 @@
 
 系统以股票基本信息、每日行情、逐笔成交和知识图谱为数据，完成 21 关任务：顺序表、查找、排序、并行计算、知识图谱与问答，并提供在浏览器里运行课程程序、演示算法过程的网页
 
-## 下载
+## 版本说明
 
-在 [Releases](https://github.com/Fantasy0504/2026-2027-BJFU-Data-Structures-Course-Design/releases/tag/Source-Code) 里下载 `Main` 版本的打包文件
+仓库里的 `Main`、`Branch1`…… 是同一个项目的不同版本，不是项目的不同部分
+
+- **`Main` 是基础版本**，第一次了解本项目请从它开始
+- `Branch1` 及以后是其他版本，在同一课题上采用了不同的实现
+- 每个版本都是完整的，放在各自的文件夹里单独运行，不需要和其他版本组合
+
+| 版本 | 定位 | 位置与说明 |
+|---|---|---|
+| `Main` | 基础版本 | [Submission/Main](Submission/Main/) · [README](Submission/Main/README.md) |
+| `Branch1` | 其他版本 | [Submission/Branch1](Submission/Branch1/) · [README](Submission/Branch1/README.md) |
+
+```
+.
+├── README.md
+└── Submission/
+    ├── README.md        放置和提交要求
+    ├── Main/            基础版本
+    └── Branch1/         其他版本
+```
+
+## 课程关卡
+
+| 关卡 | 内容 |
+|---|---|
+| 1～3 | 股票基本信息的存储、删除、修改 |
+| 4～10 | 顺序查找、折半查找、二叉排序树、B 树、字典树、开放地址法、链地址法 |
+| 11～14 | 直接插入排序、快速排序、堆排序、归并排序 |
+| 15、16 | 顺序表、二叉树并行交易评估（累计 VWAP） |
+| 17～20 | 实体识别、关系抽取、邻接表构建知识图谱、股票推荐 |
+| 21 | 基于知识图谱和大模型的股票问答 |
+
+## 基础版本 Main
+
+- 网页：单文件原生 HTML、CSS、JavaScript
+- 服务：Python 标准库，编译运行课程程序
+- 数据：课程提供的 300 支股票
+- 第 15、16 关：网页内用 CPU 模拟，附华为昇腾 Notebook
+- 第 21 关：默认用本地规则回答，可接大模型
+
+### 下载
+
+在 [Releases](https://github.com/Fantasy0504/2026-2027-BJFU-Data-Structures-Course-Design/releases/tag/Source-Code) 里下载基础版本的打包文件
 
 | 附件 | 适合 | 需要准备 |
 |---|---|---|
@@ -17,34 +58,9 @@
 
 页面上自动生成的 `Source code` 压缩包是仓库文件的快照，不是上面两个附件
 
-## 仓库结构
+### 从源码运行
 
-```
-.
-├── README.md
-└── Submission/          小组各版本的可视化页面
-    ├── README.md        放置和提交要求
-    ├── Main/            主版本
-    └── Branch1/         分支版本
-```
-
-各版本相互独立，进入对应文件夹按它自己的说明运行
-
-## 两个版本
-
-| | [Main](Submission/Main/) | [Branch1](Submission/Branch1/) |
-|---|---|---|
-| 网页 | 单文件原生 HTML、CSS、JavaScript | 动画工作台（HTML、CSS、Canvas），另附 React 工作台 |
-| 服务 | Python 标准库 | Python 本机服务，C++ 后端 |
-| 数据 | 课程提供的 300 支股票 | 12 支虚构股票的合成数据 |
-| 系统 | Windows | Windows、macOS |
-| 第 15、16 关 | 网页内 CPU 模拟，附华为昇腾 Notebook | 网页内 CPU 演示，附 CPU 与 NPU 源码 |
-| 第 21 关问答 | 本地规则回答，可接大模型 | 原生 C++ 图谱检索，接 DeepSeek |
-| 说明 | [README](Submission/Main/README.md) | [README](Submission/Branch1/README.md) |
-
-## 快速开始
-
-### Main
+仅支持 Windows
 
 1. 进入 `Submission/Main/`
 2. g++ 不在 `C:/msys64/ucrt64/bin/` 时，在 `Backend/config.json` 的 `compiler` 里改成自己的路径
@@ -59,26 +75,21 @@ git lfs pull
 
 没有拉取时这个文件只有几行指针内容，第 15、16 关无法运行；`Main.zip` 里是完整文件
 
+## 其他版本
+
 ### Branch1
 
-需要先安装构建依赖并编译 C++ 后端，macOS 和 Windows 的步骤见 [Branch1 的说明](Submission/Branch1/README.md)
+- 网页：动画工作台（HTML、CSS、Canvas），另附 React 工作台
+- 服务：Python 本机服务与 C++ 后端
+- 数据：随版本提供 12 支虚构股票的合成数据，不需要另外准备课程数据
+- 第 21 关：原生 C++ 图谱检索，接 DeepSeek
+- 支持 Windows 和 macOS
 
-随分支提供合成数据，不需要另外准备课程数据
-
-## 课程关卡
-
-| 关卡 | 内容 |
-|---|---|
-| 1～3 | 股票基本信息的存储、删除、修改 |
-| 4～10 | 顺序查找、折半查找、二叉排序树、B 树、字典树、开放地址法、链地址法 |
-| 11～14 | 直接插入排序、快速排序、堆排序、归并排序 |
-| 15、16 | 顺序表、二叉树并行交易评估（累计 VWAP） |
-| 17～20 | 实体识别、关系抽取、邻接表构建知识图谱、股票推荐 |
-| 21 | 基于知识图谱和大模型的股票问答 |
+需要先安装构建依赖并编译 C++ 后端，步骤见 [Branch1 的说明](Submission/Branch1/README.md)
 
 ## 添加新版本
 
-在 `Submission/` 下新建 `Branch2/`、`Branch3/`……，要求和说明模板见 [Submission 的说明](Submission/README.md)，放好后在其中的页面列表里加一行
+`Main` 保持为基础版本；其他版本在 `Submission/` 下依次新建 `Branch2/`、`Branch3/`……，要求和说明模板见 [Submission 的说明](Submission/README.md)，放好后在其中的页面列表里加一行
 
 ## 注意事项
 
