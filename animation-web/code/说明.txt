@@ -1,0 +1,13 @@
+﻿没有在 config.json 里填写 tasks_dir 时，网页从这个文件夹找课程程序和数据
+
+放进来的文件：
+  task01_*.cpp … task20_*.cpp（文件名以 task 加两位关卡号开头）
+  stocks.txt、detail/、entity.txt、relation.txt
+  trades.txt（第 15、16 关用，约 190 MB）
+
+只显示核心代码：在代码里加两行注释
+  // 核心开始
+  ……
+  // 核心结束
+
+详细说明见上一级的“二次开发说明.md”
