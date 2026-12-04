@@ -1,0 +1,21 @@
+Options -Indexes
+
+AuthType Basic
+AuthName "Stock Analytics"
+AuthBasicProvider file
+AuthUserFile /var/www/html/stock-analytics/.htpasswd
+Require valid-user
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteOptions IgnoreInherit
+
+RewriteRule ^api(?:/.*)?$ gateway.php [END]
+RewriteRule ^$ index.html [END]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*/?$ index.html [END]
