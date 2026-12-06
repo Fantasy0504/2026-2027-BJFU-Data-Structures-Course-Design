@@ -154,14 +154,22 @@ string EvaluateTrade(const trades &target, const SumResult &sum)
 
     // TODO 5A：计算 VWAP，并根据卖方评价规则返回结果。
     vwap = turnover / volume;
-    if (price > vwap)
+    (void)price;
+    (void)vwap;
+
+    // 原始成交价乘以累计股数后，与原始单位的累计成交额直接比较。
+    // 若乘积超过 long long 的边界，可直接确定比较结果。
+    if (target.price > LLONG_MAX / volume)
+        return "投资成功";
+    if (target.price < LLONG_MIN / volume)
+        return "投资失败";
+
+    long long priceAmount = static_cast<long long>(target.price) * volume;
+    if (priceAmount > sum.turnover)
     {
         return "投资成功";
     }
-    else
-    {
-        return "投资失败";//相等也判失败
-    }
+    return "投资失败";//相等也判失败
     // END TODO 5A
         
 }
